@@ -219,6 +219,43 @@ footer{background:var(--surface);padding:3rem 0;border-top:1px solid var(--borde
 
     <div class="status-articles">
 
+
+      <!-- Стаття: Переваги та недоліки статусу S у 2026 році -->
+      <div class="accordion-item">
+        <button class="accordion-trigger" onclick="toggleArticle(this)">
+          <span id="pc26-h1">Переваги та недоліки статусу S у 2026 році: чесний аналіз</span>
+          <span class="arrow">▼</span>
+        </button>
+        <div class="accordion-content" style="max-height: 4000px;">
+          <div class="accordion-inner">
+            <span class="article-date">21.12.2026</span>
+            <p id="pc26-p1" class="article-p"></p>
+            <p id="pc26-p2" class="article-p"></p>
+
+            <h3 id="pc26-sub1"></h3>
+            <p id="pc26-p3" class="article-p"></p>
+            <ul class="article-list">
+              <li id="pc26-li1"></li>
+              <li id="pc26-li2"></li>
+              <li id="pc26-li3"></li>
+              <li id="pc26-li4"></li>
+            </ul>
+
+            <h3 id="pc26-sub2"></h3>
+            <p id="pc26-p4" class="article-p"></p>
+            <ul class="article-list">
+              <li id="pc26-li5"></li>
+              <li id="pc26-li6"></li>
+              <li id="pc26-li7"></li>
+              <li id="pc26-li8"></li>
+            </ul>
+
+            <h3 id="pc26-sub3"></h3>
+            <p id="pc26-out" class="article-p" style="margin-top:0.5rem; font-weight:500;"></p>
+          </div>
+        </div>
+      </div>
+
       <!-- Стаття: Подорожі та поїздки в Україну зі статусом S у 2026 році -->
       <div class="accordion-item">
         <button class="accordion-trigger" onclick="toggleArticle(this)">
@@ -933,6 +970,28 @@ const T = {
     "nr-title": "Статус S у Швейцарії. Актуальні новини",
     "nr-sub": "Свіжі матеріали, офіційні заяви та корисна інформація для української громади.",
 
+    /* ТЕКСТ СТАТТІ: ПЕРЕВАГИ ТА НЕДОЛІКИ СТАТУСУ S 2026 (UA) */
+    "pc26-h1": "Переваги та недоліки статусу S у 2026 році: чесний аналіз",
+    "pc26-p1": "Наприкінці 2026 року система тимчасового захисту для українців у Швейцарії вже давно перейшла зі стадії «екстреної допомоги» в режим довгострокових правил. 19 серпня 2026 року Федеральна рада ухвалила рішення не скасовувати статус S щонайменше до 4 березня 2028 року. Водночас правила для нових заявників стали суворішими, а для тих, хто приїхав у 2022 році, дедалі гостріше постає питання майбутнього після п’яти років проживання.",
+    "pc26-p2": "Щоб тверезо оцінити свої перспективи, варто без ілюзій подивитися на реальні плюси та мінуси статусу S у 2026 році.",
+
+    "pc26-sub1": "Головні переваги статусу S",
+    "pc26-p3": "Для більшості українців у Швейцарії статус S залишається швидким і захищеним правовим механізмом, який не потребує проходження стандартної процедури притулку.",
+    "pc26-li1": "<strong>Гарантована тривалість та підтримка:</strong> дія статусу продовжена щонайменше до 4 березня 2028 року. Разом із ним продовжено і федеральну програму інтеграції (Programm S), у межах якої Конфедерація виділяє кантонам 3000 франків на людину на рік — передусім на мовні курси, освіту та доступ до ринку праці.",
+    "pc26-li2": "<strong>Спрощений доступ до роботи:</strong> працювати дозволено без періоду очікування. Ба більше, з 1 грудня 2025 року для працевлаштування, самозайнятості, звільнення чи зміни місця роботи більше не потрібно отримувати окремий дозвіл (<em>Bewilligungspflicht</em>) — достатньо простої реєстрації/повідомлення (<em>Meldepflicht</em>).",
+    "pc26-li3": "<strong>Свобода подорожей:</strong> власники посвідчення S мають право виїжджати за кордон і повертатися до Швейцарії без окремого дозволу на подорож (<em>Reisebewilligung</em>). Поїздки в Україну дозволені, але не довше ніж 15 днів за півріччя.",
+    "pc26-li4": "<strong>Базовий захист для вже зареєстрованих:</strong> нові обмеження щодо регіону походження та військового обов’язку не мають зворотної сили — вони стосуються лише нових заявників і не впливають на тих, хто вже має статус S або приїжджає за процедурою возз’єднання сім’ї.",
+
+    "pc26-sub2": "Основні недоліки та обмеження",
+    "pc26-p4": "Попри стабільність захисту, статус S має системні мінуси, які особливо відчуваються через кілька років життя в країні.",
+    "pc26-li5": "<strong>Тимчасова природа навіть через 5 років:</strong> посвідчення S потрібно продовжувати щороку. Навіть після п’яти років безперервного перебування (для першої хвилі біженців цей момент настане в березні 2027 року) видається дозвіл B, який усе одно прив’язаний до статусу S. Якщо Федеральна рада скасує тимчасовий захист, такий дозвіл B припинить дію автоматично.",
+    "pc26-li6": "<strong>Обмежений вибір місця проживання:</strong> самостійно переїхати до іншого кантону не можна — для цього потрібен письмовий дозвіл Державного секретаріату з міграції (SEM), який зазвичай надається лише для возз’єднання сім’ї або у вразливих випадках. У разі отримання соціальної допомоги навіть зміна громади всередині кантону (наприклад, Цюриха) вимагає згоди нової громади.",
+    "pc26-li7": "<strong>Жорсткі фільтри для нових заявників:</strong> із 1 листопада 2025 року під час розгляду нових заяв враховується регіон походження в Україні (повернення до 7 регіонів вважається допустимим). А з 20 серпня 2026 року набуло чинності обмеження для військовозобов’язаних: статус S більше не надають чоловікам віком 23–60 років, якщо вони не виконують своїх військових обов’язків в Україні та не мають законного відстрочення.",
+    "pc26-li8": "<strong>Складнощі переходу до незалежного статусу:</strong> отримати повноцінний дозвіл B, не прив’язаний до статусу S, непросто. Основні шляхи — це або робочий дозвіл для висококваліфікованих спеціалістів у дефіцитних сферах (наприклад, IT чи медицина), або заява за «важкими обставинами» (<em>Härtefall</em>) після п’яти років безперервного проживання, повної фінансової та соціальної інтеграції й наявності визнаного мовного сертифіката (із відмовою від статусу S).",
+
+    "pc26-sub3": "Висновок",
+    "pc26-out": "У 2026 році статус S залишається надійним захистом для тих, хто вже перебуває у Швейцарії, і дає чудовий інструмент для роботи та навчання завдяки спрощеному працевлаштуванню й фінансуванню інтеграції. Проте стратегічно покладатися лише на нього як на «вічний» дозвіл на проживання не варто. Тим, хто планує довгострокове життя у Швейцарії, найрозумніше вже зараз фокусуватися на вивченні мови, стабільній роботі й підготовці ґрунту для переходу на самостійний дозвіл B.",
+
     /* ТЕКСТ СТАТТІ ПРО ПОЇЗДКИ 2026 (UA) */
     "trv26-h1": "Подорожі та поїздки в Україну зі статусом S у 2026 році: дозволені терміни та правила",
     "trv26-p1": "Отримання тимчасового захисту у Швейцарії надає українським біженцям право на легальне проживання, соціальну підтримку та інтеграцію на ринку праці. Водночас питання поїздок на батьківщину суворо регламентовані міграційним законодавством Швейцарії. З наближенням актуальних термінів та оновленням правил важко переоцінити важливість дотримання встановлених лімітів, щоб уникнути ризику втрати статусу S.",
@@ -1328,6 +1387,29 @@ const T = {
     
     "nr-title": "Status S in der Schweiz. Aktuelle Nachrichten",
     "nr-sub": "Aktuelle Materialien, offizielle Erklärungen und nützliche Informationen für die ukrainische Gemeinschaft.",
+
+
+    /* TEXT ARTIKEL: VOR- UND NACHTEILE DES STATUS S 2026 (DE) */
+    "pc26-h1": "Vor- und Nachteile des Schutzstatus S im Jahr 2026: eine ehrliche Analyse",
+    "pc26-p1": "Ende 2026 ist das System des vorübergehenden Schutzes für Ukrainerinnen und Ukrainer in der Schweiz längst von der «Nothilfe» zu langfristigen Regeln übergegangen. Am 19. August 2026 beschloss der Bundesrat, den Status S mindestens bis zum 4. März 2028 nicht aufzuheben. Gleichzeitig sind die Regeln für Neuantragstellende strenger geworden, und für diejenigen, die 2022 angekommen sind, stellt sich zunehmend die Frage nach der Zukunft nach fünf Jahren Aufenthalt.",
+    "pc26-p2": "Um die eigenen Perspektiven nüchtern einzuschätzen, lohnt sich ein realistischer Blick auf die tatsächlichen Vor- und Nachteile des Status S im Jahr 2026.",
+
+    "pc26-sub1": "Die wichtigsten Vorteile des Status S",
+    "pc26-p3": "Für die meisten Ukrainerinnen und Ukrainer in der Schweiz bleibt der Status S ein schneller und geschützter Rechtsmechanismus, der kein reguläres Asylverfahren erfordert.",
+    "pc26-li1": "<strong>Garantierte Dauer und Unterstützung:</strong> Der Status wurde mindestens bis zum 4. März 2028 verlängert. Zusammen damit läuft auch das Bundesintegrationsprogramm (Programm S) weiter, in dessen Rahmen der Bund den Kantonen 3000 Franken pro Person und Jahr zur Verfügung stellt — vor allem für Sprachkurse, Bildung und den Arbeitsmarktzugang.",
+    "pc26-li2": "<strong>Vereinfachter Zugang zum Arbeitsmarkt:</strong> Arbeiten ist ohne Wartefrist erlaubt. Seit dem 1. Dezember 2025 ist für die Aufnahme einer Erwerbstätigkeit, Selbstständigkeit, Kündigung oder einen Stellenwechsel keine separate Bewilligung (<em>Bewilligungspflicht</em>) mehr nötig — es genügt eine einfache Meldung (<em>Meldepflicht</em>).",
+    "pc26-li3": "<strong>Reisefreiheit:</strong> Inhaberinnen und Inhaber des Ausweises S dürfen ohne separate Reisebewilligung ins Ausland reisen und in die Schweiz zurückkehren. Reisen in die Ukraine sind erlaubt, jedoch nicht länger als 15 Tage pro Halbjahr.",
+    "pc26-li4": "<strong>Grundschutz für bereits Registrierte:</strong> Die neuen Einschränkungen bezüglich Herkunftsregion und Militärpflicht gelten nicht rückwirkend — sie betreffen ausschliesslich Neuantragstellende und haben keine Auswirkungen auf Personen, die den Status S bereits besitzen oder im Rahmen des Familiennachzugs einreisen.",
+
+    "pc26-sub2": "Wesentliche Nachteile und Einschränkungen",
+    "pc26-p4": "Trotz der Stabilität des Schutzes weist der Status S systemische Nachteile auf, die nach einigen Jahren des Lebens im Land besonders spürbar werden.",
+    "pc26-li5": "<strong>Vorübergehender Charakter auch nach 5 Jahren:</strong> Der Ausweis S muss jährlich verlängert werden. Selbst nach fünf Jahren ununterbrochenen Aufenthalts (für die erste Flüchtlingswelle ist dies im März 2027 der Fall) wird eine Bewilligung B ausgestellt, die weiterhin an den Status S gekoppelt ist. Hebt der Bundesrat den vorübergehenden Schutz auf, erlischt diese B-Bewilligung automatisch.",
+    "pc26-li6": "<strong>Eingeschränkte Wahl des Wohnorts:</strong> Ein eigenmächtiger Umzug in einen anderen Kanton ist nicht erlaubt — dafür ist eine schriftliche Genehmigung des Staatssekretariats für Migration (SEM) erforderlich, die meist nur bei Familiennachzug oder in besonders verletzlichen Fällen erteilt wird. Bei Sozialhilfebezug erfordert selbst ein Gemeindewechsel innerhalb des Kantons (z. B. Zürich) die Zustimmung der neuen Gemeinde.",
+    "pc26-li7": "<strong>Strenge Filter für Neuantragstellende:</strong> Seit dem 1. November 2025 wird bei neuen Gesuchen die Herkunftsregion in der Ukraine berücksichtigt (eine Rückkehr in 7 Regionen gilt als zumutbar). Zudem gilt seit dem 20. August 2026 eine Einschränkung für Wehrpflichtige: Männer im Alter von 23 bis 60 Jahren erhalten keinen Status S mehr, wenn sie ihren Militärpflichten in der Ukraine nicht nachkommen und keine gesetzliche Aufschiebung haben.",
+    "pc26-li8": "<strong>Hürden beim Wechsel zu einem unabhängigen Status:</strong> Eine reguläre, nicht an den Status S gekoppelte B-Bewilligung zu erhalten, ist nicht einfach. Die Hauptwege sind entweder eine Arbeitsbewilligung für hochqualifizierte Fachkräfte in Mangelberufen (z. B. IT oder Medizin) oder ein Härtefallgesuch nach fünf Jahren ununterbrochenem Aufenthalt, vollständiger finanzieller und sozialer Integration sowie einem anerkannten Sprachzertifikat (unter Verzicht auf den Status S).",
+
+    "pc26-sub3": "Fazit",
+    "pc26-out": "Im Jahr 2026 bleibt der Status S ein verlässlicher Schutz für alle, die bereits in der Schweiz leben, und bietet dank vereinfachtem Arbeitsmarktzugang und Integrationsförderung gute Voraussetzungen für Arbeit und Bildung. Strategisch sollte man sich jedoch nicht darauf verlassen, dass er eine «ewige» Aufenthaltsbewilligung ist. Wer langfristig in der Schweiz bleiben möchte, tut gut daran, sich schon jetzt auf Spracherwerb, eine stabile Anstellung und die Vorbereitung eines Wechsels auf eine eigenständige B-Bewilligung zu konzentrieren.",
 
     /* TEXT ARTIKEL REISEN 2026 (DE) */
     "trv26-h1": "Reisen in die Ukraine mit dem Status S im Jahr 2026: Zulässige Fristen und Regeln",

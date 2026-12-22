@@ -234,6 +234,28 @@ footer{background:var(--surface);padding:3rem 0;border-top:1px solid var(--borde
 .event-card-pulse-red {
   animation: pulseGlowRed 2s infinite ease-in-out;
 }
+
+   /* Яркая и частая пульсация зелённог цвета */
+  @keyframes pulseGlowGreen {
+  0% {
+    box-shadow: 0 0 0 0 rgba(37, 162, 68, 0.65);
+    border-color: #BBF7D0;
+  }
+  50% {
+    box-shadow: 0 0 20px 6px rgba(37, 162, 68, 0.45);
+    border-color: var(--green);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(37, 162, 68, 0.65);
+    border-color: #BBF7D0;
+  }
+}
+
+.event-card-pulse-green {
+  border: 2px solid var(--green) !important;
+  animation: pulseGlowGreen 0.8s infinite ease-in-out;
+}
+  
   /* Яркая и частая пульсация ярко-оранжевого цвета */
 @keyframes pulseGlowOrangeFast {
   0% {

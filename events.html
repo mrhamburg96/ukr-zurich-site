@@ -284,6 +284,39 @@ footer{background:var(--surface);padding:3rem 0;border-top:1px solid var(--borde
   <!-- Лента событий (новые статьи добавляются на первое место) -->
   <div class="events-feed">
 
+    <!-- Событие 7 (23.12.2026 — Привітання з прийдешнім Різдвом) -->
+    <div class="event-card" id="event-new-7">
+      <div class="event-preview">
+        <div class="event-meta">
+          <div class="event-date" id="ev7-date">23.12.2026 · Цюрих</div>
+          <h3 class="event-title" id="ev7-title">Вітаємо з наступаючим Різдвом!</h3>
+          <p class="event-excerpt" id="ev7-excerpt">Наближається Різдво — особливий час тепла, світла, надії та родинного затишку. Від усього серця команда Українського інтеграційного та громадського центру Цюриха (UAGZ) вітає вас із наступаючим святом!</p>
+        </div>
+        <img src="Christmas.webp" alt="Привітання з Різдвом від UAGZ" class="event-thumb">
+      </div>
+
+      <button class="event-toggle-btn" onclick="toggleEvent('event-new-7', this)" id="ev7-btn">Читати далі ➔</button>
+
+      <div class="event-details">
+        <div class="event-expanded-layout">
+          <div>
+            <img src="Christmas.webp" alt="Привітання з Різдвом від UAGZ" class="event-expanded-img">
+          </div>
+          <div class="event-expanded-text">
+            <p id="ev7-p1">Дорогі друзі, партнери та вся наша велика українська спільното в Цюриху!</p>
+            <p id="ev7-p2">Наближається Різдво — особливий час тепла, світла, надії та родинного затишку. Від усього серця команда Українського інтеграційного та громадського центру Цюриха (UAGZ) вітає вас із наступаючим святом!</p>
+            <p id="ev7-p3">Рік, що минає, подарував нам багато теплих зустрічей, щирих усмішок і спільних ініціатив. Кожного разу, коли ми збиралися разом на наших заходах, творчих майстер-класах чи в родинному колі, ми переконувалися: навіть далеко від рідного дому ми здатні створювати простір підтримки, єдності та справжнього українського тепла.</p>
+            <p id="ev7-p4">Дякуємо кожному, хто був із нами цього року — волонтерам, учасникам, батькам, дітям, а також нашим швейцарським друзям і партнерам за солідарність та допомогу.</p>
+            <p id="ev7-p5">Нехай це Різдво принесе у ваші домівки мир, злагоду, душевний спокій і віру в добрі зміни. Бажаємо вам і вашим близьким міцного здоров’я, світлих думок, щасливих моментів поруч із найріднішими та незламної надії на мирне й щасливе майбутнє для України.</p>
+            <p id="ev7-p6"><strong>З прийдешнім Різдвом! Світлих і затишних свят!</strong></p>
+            <p id="ev7-p7">З повагою та теплом — команда UAGZ</p>
+
+            <img src="Christmas-komanda.webp" alt="Команда UAGZ" class="event-expanded-img" style="margin: 15px 0;">
+          </div>
+        </div>
+      </div>
+    </div>
+
     <!-- Событие 6 (25.08.2026 — Звіт про подію: «Родинне Коло III») -->
     <div class="event-card" id="event-new-6">
       <div class="event-preview">
@@ -543,6 +576,19 @@ const T = {
 
     "sec-events-title": "Наші події",
 
+    /* Переводы для события 7 (23.12.2026) */
+    "ev7-date": "23.12.2026 · Цюрих",
+    "ev7-title": "Вітаємо з наступаючим Різдвом!",
+    "ev7-excerpt": "Наближається Різдво — особливий час тепла, світла, надії та родинного затишку. Від усього серця команда Українського інтеграційного та громадського центру Цюриха (UAGZ) вітає вас із наступаючим святом!",
+    "ev7-btn": "Читати далі ➔",
+    "ev7-p1": "Дорогі друзі, партнери та вся наша велика українська спільното в Цюриху!",
+    "ev7-p2": "Наближається Різдво — особливий час тепла, світла, надії та родинного затишку. Від усього серця команда Українського інтеграційного та громадського центру Цюриха (UAGZ) вітає вас із наступаючим святом!",
+    "ev7-p3": "Рік, що минає, подарував нам багато теплих зустрічей, щирих усмішок і спільних ініціатив. Кожного разу, коли ми збиралися разом на наших заходах, творчих майстер-класах чи в родинному колі, ми переконувалися: навіть далеко від рідного дому ми здатні створювати простір підтримки, єдності та справжнього українського тепла.",
+    "ev7-p4": "Дякуємо кожному, хто був із нами цього року — волонтерам, учасникам, батькам, дітям, а також нашим швейцарським друзям і партнерам за солідарність та допомогу.",
+    "ev7-p5": "Нехай це Різдво принесе у ваші домівки мир, злагоду, душевний спокій і віру в добрі зміни. Бажаємо вам і вашим близьким міцного здоров’я, світлих думок, щасливих моментів поруч із найріднішими та незламної надії на мирне й щасливе майбутнє для України.",
+    "ev7-p6": "<strong>З прийдешнім Різдвом! Світлих і затишних свят!</strong>",
+    "ev7-p7": "З повагою та теплом — команда UAGZ",
+
     /* Переводы для события 6 (25.08.2026) */
     "ev6-date": "25.08.2026 · Цюрих",
     "ev6-title": "Звіт про подію: «Родинне Коло III» (23 серпня 2026 року)",
@@ -651,6 +697,19 @@ const T = {
     "art-p8": "Gemeinsam können wir mehr Möglichkeiten für Ukrainer schaffen und einen bedeutenden Beitrag zur Entwicklung der Gemeinschaft in Zürich leisten.",
 
     "sec-events-title": "Unsere Ereignisse",
+
+    /* Немецкий перевод для события 7 (23.12.2026) */
+    "ev7-date": "23.12.2026 · Zürich",
+    "ev7-title": "Frohe bevorstehende Weihnachten!",
+    "ev7-excerpt": "Weihnachten steht vor der Tür — eine besondere Zeit der Wärme, des Lichts, der Hoffnung und der familiären Geborgenheit. Das Team des Ukrainischen Integrations- und Kulturzentrums Zürich (UAGZ) wünscht Ihnen von ganzem Herzen frohe Festtage!",
+    "ev7-btn": "Mehr erfahren ➔",
+    "ev7-p1": "Liebe Freunde, Partner und unsere ganze ukrainische Gemeinschaft in Zürich!",
+    "ev7-p2": "Weihnachten steht vor der Tür — eine besondere Zeit der Wärme, des Lichts, der Hoffnung und der familiären Geborgenheit. Das Team des Ukrainischen Integrations- und Kulturzentrums Zürich (UAGZ) wünscht Ihnen von ganzem Herzen frohe und besinnliche bevorstehende Feiertage!",
+    "ev7-p3": "Das zu Ende gehende Jahr hat uns viele herzliche Begegnungen, ehrliches Lächeln und gemeinsame Initiativen geschenkt. Jedes Mal, wenn wir bei unseren Veranstaltungen, Kreativworkshops oder im Familienkreis zusammenkamen, haben wir gespürt: Auch fernab der Heimat können wir einen Raum der Unterstützung, des Zusammenhalts und echter Wärme schaffen.",
+    "ev7-p4": "Wir danken allen, die uns in diesem Jahr begleitet haben — den Freiwilligen, Teilnehmenden, Eltern, Kindern sowie unseren Schweizer Freunden und Partnern für ihre Solidarität und wertvolle Hilfe.",
+    "ev7-p5": "Möge dieses Weihnachtsfest Frieden, Harmonie, innere Ruhe und Zuversicht in Ihre Häuser bringen. Wir wünschen Ihnen und Ihren Liebsten gute Gesundheit, helle Gedanken, glückliche Momente im Kreise der Familie und ungebrochene Hoffnung auf eine friedliche Zukunft für die Ukraine.",
+    "ev7-p6": "<strong>Frohe bevorstehende Weihnachten und besinnliche Festtage!</strong>",
+    "ev7-p7": "Mit herzlichen Grüßen — Ihr UAGZ-Team",
 
     /* Немецкий перевод для события 6 (25.08.2026) */
     "ev6-date": "25.08.2026 · Zürich",
